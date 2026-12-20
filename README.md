@@ -38,9 +38,9 @@ This devcontainer supports the `debian` base images as variants, as follows:
 | Debian 10      | `buster` or `debian-10`   |
 
 > [!TIP]
-> If you are setting up a new project, avoid Debian 11 (`bullseye`) and older as they are end-of-life.
-> Debian 12 (`bookworm`) is end-of-life and will have LTS status until 2028.
-> Use `trixie` for new projects as it will have LTS status until 2030.
+> - If you are setting up a new project, avoid Debian 11 (`bullseye`) and older as they are end-of-life.
+> - Debian 12 (`bookworm`) is end-of-life and will have LTS status until 2028.
+> - Use `trixie` for new projects as it will have LTS status until 2030.
 
 > [!NOTE]
 > Nothing is inherently incompatible with the `ubuntu` base images AFAIK, however they were not tested.
