@@ -5,7 +5,7 @@
 		"context": ".",
 		"args": {
 			"FEDORA_COMPAT" : "1", // enables fedora compatibility mode (extra dialout group with gid 18)
-			"VARIANT": "bookworm"
+			"VARIANT": "trixie"
 		}
 	},
 	"customizations": {
